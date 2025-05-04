@@ -4,7 +4,7 @@
 
 **Version:** 1.0  
 **Date:** 2025-05-03  
-**Author:** zwapercan & GitHub Copilot
+**Author:** Zwaper
 
 ---
 
